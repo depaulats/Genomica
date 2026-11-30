@@ -69,7 +69,6 @@ O Bioconda exige que os canais estejam em uma ordem específica, e que a priorid
 
 Crie a pasta que vai guardar os dados da disciplina. Deixá-la no disco do Windows faz os arquivos aparecerem no Explorer, o que ajuda na hora de abrir resultados em outros programas:
 
-    mkdir -p /mnt/c/genomica
     cd /mnt/c/genomica
 
 ### Ambientes, e o que é esse `(base)`
