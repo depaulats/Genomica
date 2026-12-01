@@ -69,6 +69,7 @@ O Bioconda exige que os canais estejam em uma ordem específica, e que a priorid
 
 Crie a pasta que vai guardar os dados da disciplina. Deixá-la no disco do Windows faz os arquivos aparecerem no Explorer, o que ajuda na hora de abrir resultados em outros programas:
 
+    mkdir -p /mnt/c/genomica
     cd /mnt/c/genomica
 
 ### Ambientes, e o que é esse `(base)`
@@ -212,4 +213,4 @@ Para baixar os dados gerados por De Paula et al. ([2024](https://doi.org/10.7717
 
 Após algum tempo, você obterá os arquivos de saída SRR28641204_1.fastq e SRR28641204_2.fastq, cada um com ca. 1 Gb.
 
-    head -n8 SRR28641204_1.fastq # verificando as duas primeiras sequências do arquivo (R1)
+    head -n8 SRR28641204/SRR28641204_1.fastq # verificando as duas primeiras sequências do arquivo (R1)
