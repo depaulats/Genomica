@@ -42,7 +42,7 @@ Quantas leituras de sequências têm nos dados simulados? Quantas leituras de se
 
 Para o controle de qualidade do seu conjunto de dados, você pode usar o software [***FastQC***](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
-Para tal, vocês irão preciar baixar e instalar o [Java JDK 27](https://download.oracle.com/java/27/latest/jdk-27_windows-x64_bin.msi).
+Para tal, vocês irão precisar baixar e instalar o [***Java JDK 27***](https://download.oracle.com/java/27/latest/jdk-27_windows-x64_bin.msi).
 
 Baixe a versão correspondente para o seu sistema operacional (Windows 10, 64 bits), descomprima o arquivo para uma pasta chamada `FastQC` dentro da pasta `genomica` e execute o script `run_fastqc`. Isto abrirá um aplicativo gráfico para você acessar seus arquivos `.FASTQ` para análise.
 
